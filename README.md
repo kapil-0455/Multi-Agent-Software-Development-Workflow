@@ -16,7 +16,7 @@ A Phase 1 MVP for turning a user story into an approved plan, generated code, an
 
 ## Run with Docker Compose
 
-1. Copy `.env.example` to `.env` and set `LLM_API_KEY` and `LLM_MODEL` for an OpenAI-compatible provider. Keep `.env` private.
+1. Copy `.env.example` to `.env` and set `GROQ_API_KEY` to your Groq API key. The default model is `openai/gpt-oss-20b`; change `LLM_MODEL` if you use another model available to your Groq account. Keep `.env` private.
 2. Build the isolated test image once from the project root:
 
    ```bash
@@ -52,7 +52,7 @@ npm install
 npm run dev
 ```
 
-Set `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`, and `DATABASE_URL` in the environment or root `.env`. The LLM integration uses an OpenAI-compatible `/chat/completions` endpoint and JSON output mode.
+Set `GROQ_API_KEY`, `LLM_MODEL`, and `DATABASE_URL` in the environment or root `.env`. The LLM integration uses Groq's OpenAI-compatible `/chat/completions` endpoint and JSON output mode.
 
 ## Tests and quality tools
 

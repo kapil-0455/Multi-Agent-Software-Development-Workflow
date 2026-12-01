@@ -22,4 +22,4 @@ The human remains the decision authority. They inspect the plan, generated files
 
 ## LLM provider
 
-The MVP uses an OpenAI-compatible chat completions endpoint configured by `LLM_BASE_URL`, `LLM_API_KEY`, and `LLM_MODEL`. The provider can be changed without editing agent code. Structured JSON output is validated by Pydantic before use.
+The MVP defaults to Groq's OpenAI-compatible chat completions endpoint. Configure `GROQ_API_KEY` and `LLM_MODEL`; `LLM_BASE_URL` remains available for compatible endpoints. The default model is `openai/gpt-oss-20b`. Structured JSON output is validated by Pydantic before use.

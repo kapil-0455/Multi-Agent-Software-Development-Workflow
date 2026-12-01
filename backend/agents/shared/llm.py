@@ -6,12 +6,12 @@ from config import settings
 
 
 def complete_json(system: str, user: str) -> dict:
-    if not settings.llm_api_key:
-        raise RuntimeError("LLM_API_KEY is not configured. Add your model provider key to .env and retry.")
+    if not settings.groq_api_key:
+        raise RuntimeError("GROQ_API_KEY is not configured. Add your Groq API key to .env and retry.")
     url = settings.llm_base_url.rstrip("/") + "/chat/completions"
     response = httpx.post(
         url,
-        headers={"Authorization": f"Bearer {settings.llm_api_key}"},
+        headers={"Authorization": f"Bearer {settings.groq_api_key}"},
         json={
             "model": settings.llm_model,
             "temperature": 0.2,
