@@ -1,0 +1,8 @@
+[
+  {
+    "id": "sample-001",
+    "project_name": "Personal Task Board",
+    "story": "Build a small task board where a person can add tasks, set priority, mark tasks complete, and filter by status.",
+    "stack": {"frontend": "React", "backend": "FastAPI", "database": "PostgreSQL"}
+  }
+]
